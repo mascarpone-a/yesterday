@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+html {
+    box-sizing: border-box;
+}
+h1, h2, h3, h4, h5, h6, p, hr {
+    padding: 0;
+    margin: 0;
+}
+*, *::before, *::after {
+    box-sizing: inherit;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    margin: 0;
+    font-family: 'inter', sans-serif;
+}
+
+.header {
+    padding: 10px 25px;
+
+    box-shadow: 0px 4px 40px #00000010;
+}
+
+.header__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    max-width: 1390px;
+    width: 100%;
+
+    margin: 0 auto;
+}
+
+.header__logo {
+    display: flex;
+    align-items: center;
+}
+
+.header__logo img {
+    width: 180px;
+    height: 59px;
+}
+
+.header__navigation {
+    max-width: 645px;
+    width: 100%;
+
+    margin: 0 15px;
+}
+
+.navigation__list {
+    display: flex;
+    justify-content: space-between;
+
+    padding: 0;
+
+    list-style: none;
+}
+
+.navigation__item a {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 25px;
+    color: black;
+}
+
+.header__contact-us {
+    width: 124px;
+    height: 42px;
+
+    flex-shrink: 0; /* Кнопка не сжимается */
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 14px;
+    color: white;
+
+    border-radius: 5px;
+
+    background: #57007B;
+    background: linear-gradient(35deg, rgba(87, 0, 123, 1) 0%, rgba(102, 117, 247, 1) 99%);
+}
