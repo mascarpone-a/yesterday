@@ -20,6 +20,12 @@ body {
     font-family: 'inter', sans-serif;
 }
 
+.container {
+    padding: 0 104px;
+}
+
+/* header */
+
 .header {
     padding: 10px 25px;
 
@@ -54,7 +60,7 @@ body {
     margin: 0 15px;
 }
 
-.navigation__list {
+.header__navigation-list {
     display: flex;
     justify-content: space-between;
 
@@ -63,7 +69,7 @@ body {
     list-style: none;
 }
 
-.navigation__item a {
+.header__navigation-item a {
     font-size: 16px;
     font-weight: 500;
     line-height: 25px;
@@ -89,4 +95,85 @@ body {
 
     background: #57007B;
     background: linear-gradient(35deg, rgba(87, 0, 123, 1) 0%, rgba(102, 117, 247, 1) 99%);
+}
+
+/* hero */
+
+.hero {
+    width: 1440px;
+    margin: 0 auto;
+}
+
+.hero__main {
+    display: flex;
+
+    margin-top: 69px;
+}
+
+.hero__main-info {
+    margin: auto 0;
+    max-height: 355px;
+    max-width: 531px;
+}
+
+.main__info-title {
+    font-size: 45px;
+    font-weight: 300;
+    line-height: 71px;
+    letter-spacing: 0.05em;
+
+    margin-bottom: 26px;
+}
+
+.info__h1--accent {
+    background: linear-gradient(180deg,rgba(222, 67, 150, 1) 0%, rgba(106, 45, 155, 0.387) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    font-size: 45px;
+    font-weight: 700;
+}
+
+.info__h1--accent-2 {
+    background: linear-gradient(40deg,rgba(139, 104, 195, 1) 0%, rgba(181, 104, 163, 1) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.info__h1--bold {
+    font-size: 53px;
+    font-weight: 600;
+}
+.main__info-description {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 36px;
+    letter-spacing: 0.008em;
+    color: #4A5568;
+
+    margin-bottom: 60px;
+}
+.main__info-get-started {
+    padding: 19px 30px;
+
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 14px;
+    letter-spacing: 0.008em;
+    color: white;
+
+    border: none;
+    border-radius: 5px;
+    background-color: #3D63EA;
+
+    cursor: pointer;
+}
+.hero__main-image {
+    width: 614px;
+    height: 546px;
 }
