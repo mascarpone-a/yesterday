@@ -31,6 +31,8 @@ body {
     font-size: 35px;
     font-weight: 700;
     line-height: 55px;
+
+    letter-spacing: 0.032em;
 }
 
 .title__accent {
@@ -390,4 +392,87 @@ body {
 }
 
 /* about us */
+
+.about-us {
+}
+.about-us__main {
+    display: flex;
+    gap: 95px;
+    margin-top: 178px;
+}
+
+.about-us__info {
+    width: 535px;
+}
+
+.about-us__line {
+    width: 69px;
+    height: 5px;
+
+    background: linear-gradient(206deg,rgba(247, 102, 128, 1) 0%, rgba(87, 0, 123, 1) 100%);
+
+    margin-bottom: 20px;
+}
+
+.about-us__title {
+    width: 460px;
+
+    font-size: 35px;
+    font-weight: 400;
+    line-height: 55px;
+    letter-spacing: 0.04em;
+}
+
+.about-us__description {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 36px;
+    letter-spacing: 0.01em;
+    color: #718096;
+
+    margin-top: 30px;
+    margin-bottom: 51px;
+}
+
+.about-us__link {
+    display: inline-flex;
+    gap: 15px;
+    align-items: center;
+
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 25px;
+    color: #57007B;
+}
+
+.about-us__link-img {
+}
+
+.about-us__video {
+}
+
+.about-us__block {
+    margin-top: 164px;
+}
+
+.about-us__caption {
+    font-size: 35px;
+    font-weight: 400;
+    line-height: 55px;
+
+    letter-spacing: 0.05em;
+}
+
+.about-us__buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 22px;
+}
+
+.about-us__button {
+    width: 45px;
+    height: 45px;
+
+    cursor: pointer;
+}
 
