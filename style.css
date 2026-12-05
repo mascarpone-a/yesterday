@@ -274,26 +274,24 @@ body {
     background: linear-gradient(#FAFAFA, #FAFAFA 0) padding-box, linear-gradient(206deg,rgba(247, 102, 128, 1) 0%, rgba(87, 0, 123, 1) 100%) border-box;
 }
 
-.services__nav {
-    display: flex;
-
-    justify-content: flex-end;
-
-    width: 1122px;
-    margin: 0 auto;
+.services__pagination {
+    display: grid;
+    
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
 }
 
-.services__nodes {
+.services__dots {
     display: flex;
     justify-content: center;
     align-items: center;
 
     gap: 8px;
     
-    margin-right: 324px;
+    grid-column: 2;
 }
 
-.services__circle {
+.services__dot {
     width: 13px;
     height: 13px;
 
@@ -301,7 +299,7 @@ body {
     border-radius: 50%;
 }
 
-.services__circle--selected {
+.services__dot--selected {
     width: 18px;
     height: 18px;
 
@@ -314,6 +312,11 @@ body {
     display: flex;
     align-items: center;
     gap: 8px;
+
+    width: 180px;
+
+    margin-left: 324px;
+    grid-column: 3;
 }
 
 .services__progres-current,
@@ -328,18 +331,21 @@ body {
 }
 
 .services__progres-total {
+    width: 20%;
     color: #57007B;
 }
 
 .services__progres-track {
-    width: 111px;
     height: 3px;
+    flex: 1;
 
     background-color: #E2E8F0;
+    overflow: hidden;
 }
 
 .services__progres-bar {
     width: 20%;
+    height: 100%;
 
     background-color: #57007B;
 }
